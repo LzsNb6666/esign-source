@@ -1,7 +1,7 @@
 {
   "name": "木木zs 的软件源",
   "identifier": "com.lzsnb6666.esign-source",
-  "subtitle": "YTKACE、Animeko、EhPanda、Ketch、Reddit、NeoFreeBird 最新正式版 IPA",
+  "subtitle": "常用应用最新正式版 IPA，每日检查更新",
   "description": "个人自用软件源，汇总常用应用的最新正式版 IPA 下载链接，每日检查更新。IPA 文件来自各项目官方发布页，本源不托管文件。",
   "iconURL": "https://avatars.githubusercontent.com/u/148647407?v=4",
   "website": "https://github.com/LzsNb6666/esign-source",
@@ -177,6 +177,35 @@
       },
       "tintColor": "000000",
       "size": 280271774
+    },
+    {
+      "name": "Instagram (RyukGram)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "faroukbmiled",
+      "subtitle": "RyukGram 2.2.0 · plugins 版",
+      "localizedDescription": "注入 RyukGram 2.2.0 的 Instagram，带隐私、下载与界面增强功能，plugins 版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "category": "social",
+      "version": "460.0.0",
+      "versionDate": "2026-12-24T00:00:00Z",
+      "versionDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
+      "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
+      "minOSVersion": "16.3",
+      "size": 417310576,
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-24T00:00:00Z",
+          "localizedDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
+          "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
+          "minOSVersion": "16.3",
+          "size": 417310576
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
