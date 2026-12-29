@@ -271,24 +271,24 @@
       "name": "Threads (ThreadsPulse)",
       "bundleIdentifier": "com.burbn.barcelona",
       "developerName": "@ipavault",
-      "subtitle": "ThreadsPulse 1.36.0 · plugins 版",
-      "localizedDescription": "注入 ThreadsPulse 1.36.0 的 Threads，挡广告、媒体下载与 OpenInThreads 扩展，plugins 版。",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2160.png",
+      "subtitle": "ThreadsPulse 1.38.0 · plugins 版",
+      "localizedDescription": "注入 ThreadsPulse 1.38.0 的 Threads，挡广告、媒体下载与 OpenInThreads 扩展，plugins 版。",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2212.png",
       "category": "social",
       "version": "460.0.0",
-      "versionDate": "2026-12-26T00:00:00+08:00",
-      "versionDescription": "Threads 更新至 460.0.0，ThreadsPulse 1.36.0。",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2160-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+      "versionDate": "2026-12-29T00:00:00+08:00",
+      "versionDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "16.3",
-      "size": 148658535,
+      "size": 143515650,
       "versions": [
         {
           "version": "460.0.0",
-          "date": "2026-12-26T00:00:00+08:00",
-          "localizedDescription": "Threads 更新至 460.0.0，ThreadsPulse 1.36.0。",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2160-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+          "date": "2026-12-29T00:00:00+08:00",
+          "localizedDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "16.3",
-          "size": 148658535
+          "size": 143515650
         }
       ],
       "appPermissions": {
