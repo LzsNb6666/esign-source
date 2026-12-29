@@ -356,6 +356,35 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "TryBox",
+      "bundleIdentifier": "app.tv.trybox.ios",
+      "developerName": "TryBox",
+      "subtitle": "电影电视剧播放（邀请制 Beta）",
+      "localizedDescription": "在 iPhone 和 iPad 上看电影和电视剧，4K 播放、无广告、片库大、字幕来源多。目前为邀请制 Beta，注册需邀请码。",
+      "iconURL": "https://trybox.app/__l5e/assets-v1/fa96f25f-e648-498f-b4f6-cf44857e2518/trybox-logo.png",
+      "category": "entertainment",
+      "version": "1.1.21",
+      "versionDate": "2026-12-28T18:18:04+08:00",
+      "versionDescription": "Beta 版更新至 1.1.21。",
+      "downloadURL": "https://assets.trybox.app/releases/trybox-ios-1.1.21.ipa",
+      "size": 65868275,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.1.21",
+          "date": "2026-12-28T18:18:04+08:00",
+          "localizedDescription": "Beta 版更新至 1.1.21。",
+          "downloadURL": "https://assets.trybox.app/releases/trybox-ios-1.1.21.ipa",
+          "size": 65868275,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
