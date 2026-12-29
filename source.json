@@ -296,6 +296,37 @@
         "privacy": {}
       },
       "tintColor": "444444"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store 应用下载与安装工具",
+      "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。标准版带实时活动与小组件，签名需占 2 个 App ID。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+      "tintColor": "#111111",
+      "category": "utilities",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T23:22:43+08:00",
+      "versionDescription": "稳定性修复与体验升级：修复 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 历史版本加载闪退与 iPadOS 导航栏异常等问题。",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23T23:22:43+08:00",
+          "localizedDescription": "稳定性修复与体验升级：修复 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 历史版本加载闪退与 iPadOS 导航栏异常等问题。",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
