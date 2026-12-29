@@ -105,14 +105,14 @@
       "version": "0.10.5",
       "versionDate": "2026-11-14T00:00:00+08:00",
       "versionDescription": "优化大型种子性能，新增导出磁力链接、Tracker 列表、重新检查文件，修复多个崩溃。",
-      "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/Ketch-v0.10.5-unsigned.ipa",
+      "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
       "minOSVersion": "15.0",
       "versions": [
         {
           "version": "0.10.5",
           "date": "2026-11-14T00:00:00+08:00",
           "localizedDescription": "优化大型种子性能，新增导出磁力链接、Tracker 列表、重新检查文件，修复多个崩溃。",
-          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/Ketch-v0.10.5-unsigned.ipa",
+          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
           "minOSVersion": "15.0"
         }
       ],
