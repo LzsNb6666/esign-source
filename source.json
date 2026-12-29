@@ -327,6 +327,35 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS 系统美化与自定义工具",
+      "localizedDescription": "iOS 系统美化工具：Wallet 卡面、自定义应用图标、角标、状态栏、相机开关、系统微调等。支持 iOS 26.0–27.4 beta 与 TrollStore 设备。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "version": "0.2.6",
+      "versionDate": "2026-12-21T01:15:54+08:00",
+      "versionDescription": "新增开关操作与验证指南，优化系统美化功能与稳定性。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-21T01:15:54+08:00",
+          "localizedDescription": "新增开关操作与验证指南，优化系统美化功能与稳定性。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
