@@ -44,19 +44,19 @@
       "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台，支持 Bangumi 云同步、离线缓存与 BitTorrent 数据源。",
       "iconURL": "https://avatars.githubusercontent.com/u/166622089",
       "category": "entertainment",
-      "version": "6.4.1",
-      "versionDate": "2026-11-18T00:00:00+08:00",
-      "versionDescription": "修复桌面端安全漏洞，官方建议所有桌面用户立即更新。",
-      "downloadURL": "https://d2.myani.org/v6.4.1/ani-6.4.1.ipa",
+      "version": "6.5.1",
+      "versionDate": "2026-12-30T08:22:07+08:00",
+      "versionDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "6.4.1",
-          "date": "2026-11-18T00:00:00+08:00",
-          "localizedDescription": "修复桌面端安全漏洞，官方建议所有桌面用户立即更新。",
-          "downloadURL": "https://d2.myani.org/v6.4.1/ani-6.4.1.ipa",
+          "version": "6.5.1",
+          "date": "2026-12-30T08:22:07+08:00",
+          "localizedDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
           "minOSVersion": "16.0",
-          "size": 48615556
+          "size": 49913460
         }
       ],
       "appPermissions": {
@@ -64,7 +64,7 @@
         "privacy": {}
       },
       "tintColor": "6c9cc4",
-      "size": 48615556
+      "size": 49913460
     },
     {
       "name": "EhPanda",
@@ -218,7 +218,7 @@
       "version": "48.3.0",
       "versionDate": "2026-12-25T00:00:00+08:00",
       "versionDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "15.0",
       "size": 604360622,
       "versions": [
@@ -226,7 +226,7 @@
           "version": "48.3.0",
           "date": "2026-12-25T00:00:00+08:00",
           "localizedDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "15.0",
           "size": 604360622
         }
@@ -248,7 +248,7 @@
       "version": "9.2.10",
       "versionDate": "2026-12-27T00:00:00+08:00",
       "versionDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
-      "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "16.1",
       "size": 160807596,
       "versions": [
@@ -256,7 +256,7 @@
           "version": "9.2.10",
           "date": "2026-12-27T00:00:00+08:00",
           "localizedDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
-          "downloadURL": "https://fastsign.dev/d/hc7sqikh/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "16.1",
           "size": 160807596
         }
@@ -336,19 +336,19 @@
       "localizedDescription": "iOS 系统美化工具：Wallet 卡面、自定义应用图标、角标、状态栏、相机开关、系统微调等。支持 iOS 26.0–27.4 beta 与 TrollStore 设备。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
-      "version": "0.2.6",
-      "versionDate": "2026-12-21T01:15:54+08:00",
-      "versionDescription": "新增开关操作与验证指南，优化系统美化功能与稳定性。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2621336,
+      "version": "0.4.5",
+      "versionDate": "2026-12-30T02:09:42+08:00",
+      "versionDescription": "支持 iOS/iPadOS 27.0–27.2.1。新增锁屏时钟字体（导入任意字体自定义数字，可调大小间距，带实时预览）与状态栏时钟可选实时跳秒；修复部分 App 图标替换不生效。含 0.4.0–0.4.4 的真·应用图标、微信输入法皮肤、系统字体替换等更新。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+      "size": 4176267,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "0.2.6",
-          "date": "2026-12-21T01:15:54+08:00",
-          "localizedDescription": "新增开关操作与验证指南，优化系统美化功能与稳定性。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
+          "version": "0.4.5",
+          "date": "2026-12-30T02:09:42+08:00",
+          "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。新增锁屏时钟字体（导入任意字体自定义数字，可调大小间距，带实时预览）与状态栏时钟可选实时跳秒；修复部分 App 图标替换不生效。含 0.4.0–0.4.4 的真·应用图标、微信输入法皮肤、系统字体替换等更新。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267,
           "minOSVersion": "16.0"
         }
       ],
