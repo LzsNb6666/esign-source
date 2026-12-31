@@ -218,7 +218,7 @@
       "version": "48.3.0",
       "versionDate": "2026-12-25T00:00:00+08:00",
       "versionDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "15.0",
       "size": 604360622,
       "versions": [
@@ -226,7 +226,7 @@
           "version": "48.3.0",
           "date": "2026-12-25T00:00:00+08:00",
           "localizedDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "15.0",
           "size": 604360622
         }
@@ -248,7 +248,7 @@
       "version": "9.2.10",
       "versionDate": "2026-12-27T00:00:00+08:00",
       "versionDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
-      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "16.1",
       "size": 160807596,
       "versions": [
@@ -256,7 +256,7 @@
           "version": "9.2.10",
           "date": "2026-12-27T00:00:00+08:00",
           "localizedDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
-          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "16.1",
           "size": 160807596
         }
@@ -278,7 +278,7 @@
       "version": "460.0.0",
       "versionDate": "2026-12-29T00:00:00+08:00",
       "versionDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
-      "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "16.3",
       "size": 143515650,
       "versions": [
@@ -286,7 +286,7 @@
           "version": "460.0.0",
           "date": "2026-12-29T00:00:00+08:00",
           "localizedDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
-          "downloadURL": "https://fastsign.dev/d/92i6kob8/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "16.3",
           "size": 143515650
         }
@@ -336,19 +336,19 @@
       "localizedDescription": "iOS 系统美化工具：Wallet 卡面、自定义应用图标、角标、状态栏、相机开关、系统微调等。支持 iOS 26.0–27.4 beta 与 TrollStore 设备。",
       "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
-      "version": "0.4.5",
-      "versionDate": "2026-12-30T02:09:42+08:00",
-      "versionDescription": "支持 iOS/iPadOS 27.0–27.2.1。新增锁屏时钟字体（导入任意字体自定义数字，可调大小间距，带实时预览）与状态栏时钟可选实时跳秒；修复部分 App 图标替换不生效。含 0.4.0–0.4.4 的真·应用图标、微信输入法皮肤、系统字体替换等更新。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267,
+      "version": "0.4.8",
+      "versionDate": "2026-12-31T04:09:16+08:00",
+      "versionDescription": "支持 iOS/iPadOS 27.0–27.2.1。0.4.8 修复应用字体后部分符号显示为空白；含 0.4.6 的系统字体一键应用（英文/中文/日文/韩文、锁屏时钟、电量数字）、内置字体编辑器、主屏幕图标大小与间距调整、移除 Dock 背景等更新。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "size": 4244344,
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "0.4.5",
-          "date": "2026-12-30T02:09:42+08:00",
-          "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。新增锁屏时钟字体（导入任意字体自定义数字，可调大小间距，带实时预览）与状态栏时钟可选实时跳秒；修复部分 App 图标替换不生效。含 0.4.0–0.4.4 的真·应用图标、微信输入法皮肤、系统字体替换等更新。",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
+          "version": "0.4.8",
+          "date": "2026-12-31T04:09:16+08:00",
+          "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。0.4.8 修复应用字体后部分符号显示为空白；含 0.4.6 的系统字体一键应用（英文/中文/日文/韩文、锁屏时钟、电量数字）、内置字体编辑器、主屏幕图标大小与间距调整、移除 Dock 背景等更新。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
           "minOSVersion": "16.0"
         }
       ],
