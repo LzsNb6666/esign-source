@@ -1,391 +1,420 @@
 {
- "name": "lzs 的订阅源",
- "identifier": "com.lzsnb6666.esign-source",
- "subtitle": "常用应用最新正式版 IPA，每日检查更新",
- "description": "个人自用软件源，汇总常用应用的最新正式版 IPA 下载链接，每日检查更新。IPA 文件来自各项目官方发布页，本源不托管文件。",
- "iconURL": "https://avatars.githubusercontent.com/u/148647407?v=4",
- "website": "https://github.com/LzsNb6666/esign-source",
- "tintColor": "1DA1F2",
- "sourceURL": "https://raw.githubusercontent.com/LzsNb6666/esign-source/main/source.json",
- "apps": [
-  {
-   "name": "YTKACE (YouTube)",
-   "bundleIdentifier": "com.google.ios.youtube",
-   "developerName": "itzzace",
-   "subtitle": "YouTube 21.51.1 基底 · iOS 17+",
-   "localizedDescription": "开源 YouTube 增强版，支持去广告、视频下载、后台播放、画中画与 SponsorBlock 跳过赞助片段。",
-   "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
-   "category": "photo-video",
-   "version": "1.3.2",
-   "versionDate": "2026-12-28T00:00:00+08:00",
-   "versionDescription": "更新队列与投放、播放器音质选择、锁屏跳过广告、SponsorBlock 标记，修复后台播放等问题。",
-   "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
-   "minOSVersion": "17.0",
-   "versions": [
+  "name": "lzs 的订阅源",
+  "identifier": "com.lzsnb6666.esign-source",
+  "subtitle": "常用应用最新正式版 IPA，每日检查更新",
+  "description": "个人自用软件源，汇总常用应用的最新正式版 IPA 下载链接，每日检查更新。IPA 文件来自各项目官方发布页，本源不托管文件。",
+  "iconURL": "https://avatars.githubusercontent.com/u/148647407?v=4",
+  "website": "https://github.com/LzsNb6666/esign-source",
+  "tintColor": "1DA1F2",
+  "sourceURL": "https://raw.githubusercontent.com/LzsNb6666/esign-source/main/source.json",
+  "apps": [
     {
-     "version": "1.3.2",
-     "date": "2026-12-28T00:00:00+08:00",
-     "localizedDescription": "更新队列与投放、播放器音质选择、锁屏跳过广告、SponsorBlock 标记，修复后台播放等问题。",
-     "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
-     "minOSVersion": "17.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "FF0000"
-  },
-  {
-   "name": "Animeko",
-   "bundleIdentifier": "org.animeko.animeko",
-   "developerName": "openani",
-   "subtitle": "一站式弹幕追番平台",
-   "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台，支持 Bangumi 云同步、离线缓存与 BitTorrent 数据源。",
-   "iconURL": "https://avatars.githubusercontent.com/u/166622089",
-   "category": "entertainment",
-   "version": "6.5.1",
-   "versionDate": "2026-12-30T08:22:07+08:00",
-   "versionDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
-   "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
-   "minOSVersion": "16.0",
-   "versions": [
+      "name": "YTKACE (YouTube)",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "subtitle": "YouTube 21.51.1 基底 · iOS 17+",
+      "localizedDescription": "开源 YouTube 增强版，支持去广告、视频下载、后台播放、画中画与 SponsorBlock 跳过赞助片段。",
+      "iconURL": "https://raw.githubusercontent.com/YTLitePlus/YTLitePlus-Altstore/main/Youtube_logo-512.png",
+      "category": "photo-video",
+      "version": "1.3.2",
+      "versionDate": "2026-12-28T00:00:00+08:00",
+      "versionDescription": "更新队列与投放、播放器音质选择、锁屏跳过广告、SponsorBlock 标记，修复后台播放等问题。",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-28T00:00:00+08:00",
+          "localizedDescription": "更新队列与投放、播放器音质选择、锁屏跳过广告、SponsorBlock 标记，修复后台播放等问题。",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "FF0000"
+    },
     {
-     "version": "6.5.1",
-     "date": "2026-12-30T08:22:07+08:00",
-     "localizedDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
-     "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
-     "minOSVersion": "16.0",
-     "size": 49913460
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "6c9cc4",
-   "size": 49913460
-  },
-  {
-   "name": "EhPanda",
-   "bundleIdentifier": "app.ehpanda",
-   "developerName": "EhPanda Team",
-   "subtitle": "E-Hentai 浏览与阅读应用",
-   "localizedDescription": "一款专为 iPhone 和 iPad 打造的免费开源 E-Hentai 浏览与阅读应用。",
-   "iconURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/icon.png",
-   "category": "entertainment",
-   "version": "3.1.0",
-   "versionDate": "2026-11-30T00:00:00+08:00",
-   "versionDescription": "新增 My Tags、webtoon 竖向阅读、下载队列排序，修复下载续传与列表滚动等问题。",
-   "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-GitHub.ipa",
-   "minOSVersion": "27.0",
-   "versions": [
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "openani",
+      "subtitle": "一站式弹幕追番平台",
+      "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台，支持 Bangumi 云同步、离线缓存与 BitTorrent 数据源。",
+      "iconURL": "https://avatars.githubusercontent.com/u/166622089",
+      "category": "entertainment",
+      "version": "6.5.1",
+      "versionDate": "2026-12-30T08:22:07+08:00",
+      "versionDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.5.1",
+          "date": "2026-12-30T08:22:07+08:00",
+          "localizedDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "minOSVersion": "16.0",
+          "size": 49913460
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "6c9cc4",
+      "size": 49913460
+    },
     {
-     "version": "3.1.0",
-     "date": "2026-11-30T00:00:00+08:00",
-     "localizedDescription": "新增 My Tags、webtoon 竖向阅读、下载队列排序，修复下载续传与列表滚动等问题。",
-     "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-GitHub.ipa",
-     "minOSVersion": "27.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "557F72"
-  },
-  {
-   "name": "Ketch",
-   "bundleIdentifier": "com.linroid.ketch.app",
-   "developerName": "linroid",
-   "subtitle": "快速开源下载管理器",
-   "localizedDescription": "适用于所有设备的快速开源下载管理器，支持多连接并行下载网页链接、FTP、种子与磁力链接。",
-   "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-   "category": "utilities",
-   "version": "0.10.5",
-   "versionDate": "2026-11-14T00:00:00+08:00",
-   "versionDescription": "优化大型种子性能，新增导出磁力链接、Tracker 列表、重新检查文件，修复多个崩溃。",
-   "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
-   "minOSVersion": "15.0",
-   "versions": [
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda Team",
+      "subtitle": "E-Hentai 浏览与阅读应用",
+      "localizedDescription": "一款专为 iPhone 和 iPad 打造的免费开源 E-Hentai 浏览与阅读应用。",
+      "iconURL": "https://raw.githubusercontent.com/EhPanda-Team/ehpanda-assets/main/app-marketplace/icon.png",
+      "category": "entertainment",
+      "version": "3.1.0",
+      "versionDate": "2026-11-30T00:00:00+08:00",
+      "versionDescription": "新增 My Tags、webtoon 竖向阅读、下载队列排序，修复下载续传与列表滚动等问题。",
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-GitHub.ipa",
+      "minOSVersion": "27.0",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-11-30T00:00:00+08:00",
+          "localizedDescription": "新增 My Tags、webtoon 竖向阅读、下载队列排序，修复下载续传与列表滚动等问题。",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-GitHub.ipa",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "557F72"
+    },
     {
-     "version": "0.10.5",
-     "date": "2026-11-14T00:00:00+08:00",
-     "localizedDescription": "优化大型种子性能，新增导出磁力链接、Tracker 列表、重新检查文件，修复多个崩溃。",
-     "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
-     "minOSVersion": "15.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Reddit (MoesReddit)",
-   "bundleIdentifier": "com.reddit.Reddit",
-   "developerName": "Moe",
-   "subtitle": "MoesReddit 4.9.5",
-   "localizedDescription": "注入 MoesReddit 4.9.5 的 Reddit 2026.50.0，三指长按打开 moemod 菜单。",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-   "category": "social",
-   "version": "2026.50.0",
-   "versionDate": "2026-12-18T00:00:00+08:00",
-   "versionDescription": "Reddit 更新至 2026.50.0，MoesReddit 4.9.5。",
-   "downloadURL": "https://drive.google.com/uc?id=1kO2egaWSngN7lhXMtuuWNk0q9-ftm_6S&export=download",
-   "minOSVersion": "16.0",
-   "versions": [
+      "name": "Ketch",
+      "bundleIdentifier": "com.linroid.ketch.app",
+      "developerName": "linroid",
+      "subtitle": "快速开源下载管理器",
+      "localizedDescription": "适用于所有设备的快速开源下载管理器，支持多连接并行下载网页链接、FTP、种子与磁力链接。",
+      "iconURL": "https://raw.githubusercontent.com/linroid/Ketch/ca3b6601a137dc35b4e1b2a8c52354042273dc75/app/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "version": "0.10.5",
+      "versionDate": "2026-11-14T00:00:00+08:00",
+      "versionDescription": "优化大型种子性能，新增导出磁力链接、Tracker 列表、重新检查文件，修复多个崩溃。",
+      "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.10.5",
+          "date": "2026-11-14T00:00:00+08:00",
+          "localizedDescription": "优化大型种子性能，新增导出磁力链接、Tracker 列表、重新检查文件，修复多个崩溃。",
+          "downloadURL": "https://github.com/linroid/Ketch/releases/download/v0.10.5/ketch-ios-0.10.5.ipa",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
-     "version": "2026.50.0",
-     "date": "2026-12-18T00:00:00+08:00",
-     "localizedDescription": "Reddit 更新至 2026.50.0，MoesReddit 4.9.5。",
-     "downloadURL": "https://drive.google.com/uc?id=1kO2egaWSngN7lhXMtuuWNk0q9-ftm_6S&export=download",
-     "minOSVersion": "16.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "NeoFreeBird X",
-   "bundleIdentifier": "com.atebits.Tweetie2",
-   "developerName": "actuallyaridan, orionblur, nyaathea",
-   "subtitle": "NeoFreeBird 7.5.0 · X 12.53",
-   "localizedDescription": "NeoFreeBird X 版，保持现代 X 外观并带 BHTwitter 等增强功能。",
-   "iconURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/x_icon_rounded.png",
-   "category": "lifestyle",
-   "version": "7.5.0",
-   "versionDate": "2026-12-18T00:00:00+08:00",
-   "versionDescription": "X 更新至 12.53，新增仅下载视频音讯、默认打开 Following 分页，修复登录与发帖、Apple Account 登录提示等问题。",
-   "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
-   "minOSVersion": "15.4",
-   "versions": [
+      "name": "Reddit (MoesReddit)",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "Moe",
+      "subtitle": "MoesReddit 4.9.5",
+      "localizedDescription": "注入 MoesReddit 4.9.5 的 Reddit 2026.50.0，三指长按打开 moemod 菜单。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "category": "social",
+      "version": "2026.50.0",
+      "versionDate": "2026-12-18T00:00:00+08:00",
+      "versionDescription": "Reddit 更新至 2026.50.0，MoesReddit 4.9.5。",
+      "downloadURL": "https://drive.google.com/uc?id=1kO2egaWSngN7lhXMtuuWNk0q9-ftm_6S&export=download",
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2026.50.0",
+          "date": "2026-12-18T00:00:00+08:00",
+          "localizedDescription": "Reddit 更新至 2026.50.0，MoesReddit 4.9.5。",
+          "downloadURL": "https://drive.google.com/uc?id=1kO2egaWSngN7lhXMtuuWNk0q9-ftm_6S&export=download",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
-     "version": "7.5.0",
-     "date": "2026-12-18T00:00:00+08:00",
-     "localizedDescription": "X 更新至 12.53，新增仅下载视频音讯、默认打开 Following 分页，修复登录与发帖、Apple Account 登录提示等问题。",
-     "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
-     "minOSVersion": "15.4",
-     "size": 280271774
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "000000",
-   "size": 280271774
-  },
-  {
-   "name": "Instagram (RyukGram)",
-   "bundleIdentifier": "com.burbn.instagram",
-   "developerName": "faroukbmiled",
-   "subtitle": "RyukGram 2.2.0 · plugins 版",
-   "localizedDescription": "注入 RyukGram 2.2.0 的 Instagram，带隐私、下载与界面增强功能，plugins 版。",
-   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-   "category": "social",
-   "version": "460.0.0",
-   "versionDate": "2026-12-24T00:00:00Z",
-   "versionDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
-   "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
-   "minOSVersion": "16.3",
-   "size": 417310576,
-   "versions": [
+      "name": "NeoFreeBird X",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "actuallyaridan, orionblur, nyaathea",
+      "subtitle": "NeoFreeBird 7.5.0 · X 12.53",
+      "localizedDescription": "NeoFreeBird X 版，保持现代 X 外观并带 BHTwitter 等增强功能。",
+      "iconURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/x_icon_rounded.png",
+      "category": "lifestyle",
+      "version": "7.5.0",
+      "versionDate": "2026-12-18T00:00:00+08:00",
+      "versionDescription": "X 更新至 12.53，新增仅下载视频音讯、默认打开 Following 分页，修复登录与发帖、Apple Account 登录提示等问题。",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+      "minOSVersion": "15.4",
+      "versions": [
+        {
+          "version": "7.5.0",
+          "date": "2026-12-18T00:00:00+08:00",
+          "localizedDescription": "X 更新至 12.53，新增仅下载视频音讯、默认打开 Following 分页，修复登录与发帖、Apple Account 登录提示等问题。",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+          "minOSVersion": "15.4",
+          "size": 280271774
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "000000",
+      "size": 280271774
+    },
     {
-     "version": "460.0.0",
-     "date": "2026-12-24T00:00:00Z",
-     "localizedDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
-     "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
-     "minOSVersion": "16.3",
-     "size": 417310576
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "TikTok (nxTikTok)",
-   "bundleIdentifier": "com.zhiliaoapp.musically",
-   "developerName": "@ipavault",
-   "subtitle": "nxTikTok 1.5.5 · No Plugins",
-   "localizedDescription": "注入 nxTikTok 1.5.5 的 TikTok，去广告、无水印下载、OLED 深色主题与区域解锁，No Plugins 版。",
-   "iconURL": "https://fastsign.dev/tg-icon/ipavault/2144.png",
-   "category": "entertainment",
-   "version": "48.3.0",
-   "versionDate": "2026-12-25T00:00:00+08:00",
-   "versionDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-   "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
-   "minOSVersion": "15.0",
-   "size": 604360622,
-   "versions": [
+      "name": "Instagram (RyukGram)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "faroukbmiled",
+      "subtitle": "RyukGram 2.2.0 · plugins 版",
+      "localizedDescription": "注入 RyukGram 2.2.0 的 Instagram，带隐私、下载与界面增强功能，plugins 版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
+      "category": "social",
+      "version": "460.0.0",
+      "versionDate": "2026-12-24T00:00:00Z",
+      "versionDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
+      "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
+      "minOSVersion": "16.3",
+      "size": 417310576,
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-24T00:00:00Z",
+          "localizedDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
+          "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
+          "minOSVersion": "16.3",
+          "size": 417310576
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
-     "version": "48.3.0",
-     "date": "2026-12-25T00:00:00+08:00",
-     "localizedDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-     "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
-     "minOSVersion": "15.0",
-     "size": 604360622
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "fd2a54"
-  },
-  {
-   "name": "Spotify (Vitrine)",
-   "bundleIdentifier": "com.spotify.client",
-   "developerName": "@ipavault",
-   "subtitle": "Vitrine 1.0.0-b30 · plugins 版",
-   "localizedDescription": "注入 Vitrine 1.0.0-b30 的 Spotify，解锁 Premium、去广告、高音质与歌词功能，plugins 版，需要付费证书。",
-   "iconURL": "https://fastsign.dev/tg-icon/ipavault/2179.png",
-   "category": "entertainment",
-   "version": "9.2.10",
-   "versionDate": "2026-12-27T00:00:00+08:00",
-   "versionDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
-   "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
-   "minOSVersion": "16.1",
-   "size": 160807596,
-   "versions": [
+      "name": "TikTok (nxTikTok)",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "@ipavault",
+      "subtitle": "nxTikTok 1.5.5 · No Plugins",
+      "localizedDescription": "注入 nxTikTok 1.5.5 的 TikTok，去广告、无水印下载、OLED 深色主题与区域解锁，No Plugins 版。",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2144.png",
+      "category": "entertainment",
+      "version": "48.3.0",
+      "versionDate": "2026-12-25T00:00:00+08:00",
+      "versionDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+      "minOSVersion": "15.0",
+      "size": 604360622,
+      "versions": [
+        {
+          "version": "48.3.0",
+          "date": "2026-12-25T00:00:00+08:00",
+          "localizedDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+          "minOSVersion": "15.0",
+          "size": 604360622
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "fd2a54"
+    },
     {
-     "version": "9.2.10",
-     "date": "2026-12-27T00:00:00+08:00",
-     "localizedDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
-     "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
-     "minOSVersion": "16.1",
-     "size": 160807596
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "00ac3f"
-  },
-  {
-   "name": "Threads (ThreadsPulse)",
-   "bundleIdentifier": "com.burbn.barcelona",
-   "developerName": "@ipavault",
-   "subtitle": "ThreadsPulse 1.38.0 · plugins 版",
-   "localizedDescription": "注入 ThreadsPulse 1.38.0 的 Threads，挡广告、媒体下载与 OpenInThreads 扩展，plugins 版。",
-   "iconURL": "https://fastsign.dev/tg-icon/ipavault/2212.png",
-   "category": "social",
-   "version": "460.0.0",
-   "versionDate": "2026-12-29T00:00:00+08:00",
-   "versionDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
-   "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
-   "minOSVersion": "16.3",
-   "size": 143515650,
-   "versions": [
+      "name": "Spotify (Vitrine)",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "@ipavault",
+      "subtitle": "Vitrine 1.0.0-b30 · plugins 版",
+      "localizedDescription": "注入 Vitrine 1.0.0-b30 的 Spotify，解锁 Premium、去广告、高音质与歌词功能，plugins 版，需要付费证书。",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2179.png",
+      "category": "entertainment",
+      "version": "9.2.10",
+      "versionDate": "2026-12-27T00:00:00+08:00",
+      "versionDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
+      "minOSVersion": "16.1",
+      "size": 160807596,
+      "versions": [
+        {
+          "version": "9.2.10",
+          "date": "2026-12-27T00:00:00+08:00",
+          "localizedDescription": "Spotify 更新至 9.2.10，Vitrine 更新至 1.0.0-b30。",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2179-Spotify%209.2.10%20%28Vitrine%201.0.0-b30%29%20%5B@ipavault%5D.ipa",
+          "minOSVersion": "16.1",
+          "size": 160807596
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "00ac3f"
+    },
     {
-     "version": "460.0.0",
-     "date": "2026-12-29T00:00:00+08:00",
-     "localizedDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
-     "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
-     "minOSVersion": "16.3",
-     "size": 143515650
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   },
-   "tintColor": "444444"
-  },
-  {
-   "name": "iPadn",
-   "bundleIdentifier": "app.local.iPadn",
-   "developerName": "mengangs",
-   "subtitle": "App Store 应用下载与安装工具",
-   "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。标准版带实时活动与小组件，签名需占 2 个 App ID。",
-   "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
-   "tintColor": "#111111",
-   "category": "utilities",
-   "version": "2.3.5",
-   "versionDate": "2026-11-23T23:22:43+08:00",
-   "versionDescription": "稳定性修复与体验升级：修复 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 历史版本加载闪退与 iPadOS 导航栏异常等问题。",
-   "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-   "size": 50052300,
-   "minOSVersion": "16.0",
-   "versions": [
+      "name": "Threads (ThreadsPulse)",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "developerName": "@ipavault",
+      "subtitle": "ThreadsPulse 1.38.0 · plugins 版",
+      "localizedDescription": "注入 ThreadsPulse 1.38.0 的 Threads，挡广告、媒体下载与 OpenInThreads 扩展，plugins 版。",
+      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2212.png",
+      "category": "social",
+      "version": "460.0.0",
+      "versionDate": "2026-12-29T00:00:00+08:00",
+      "versionDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
+      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+      "minOSVersion": "16.3",
+      "size": 143515650,
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2026-12-29T00:00:00+08:00",
+          "localizedDescription": "ThreadsPulse 更新至 1.38.0：新增滑动切换分页与玻璃透镜效果，改善影片转档，修复多项下载问题。",
+          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2212-Threads%20460.0.0%20%28ThreadsPulse%29%20%5B@ipavault%5D.ipa",
+          "minOSVersion": "16.3",
+          "size": 143515650
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "tintColor": "444444"
+    },
     {
-     "version": "2.3.5",
-     "buildVersion": "41",
-     "date": "2026-11-23T23:22:43+08:00",
-     "localizedDescription": "稳定性修复与体验升级：修复 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 历史版本加载闪退与 iPadOS 导航栏异常等问题。",
-     "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-     "size": 50052300,
-     "minOSVersion": "16.0"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "Facet",
-   "bundleIdentifier": "com.huami.facet",
-   "developerName": "huami1314",
-   "subtitle": "iOS 系统美化与自定义工具",
-   "localizedDescription": "iOS 系统美化工具：Wallet 卡面、自定义应用图标、角标、状态栏、相机开关、系统微调等。支持 iOS 26.0–27.4 beta 与 TrollStore 设备。",
-   "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-   "category": "utilities",
-   "version": "0.4.12",
-   "versionDate": "2026-12-31T16:22:32+08:00",
-   "versionDescription": "支持 iOS/iPadOS 27.0–27.2.1。0.4.12 修复部分字体时间冒号与数字重叠、英文/数字/标点/日文假名位置偏移，修复字面大小和行距调整对英文、数字和日文不生效的问题，并新增中文标点间距调整；包含 0.4.9 的字符重叠与方框修复。",
-   "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
-   "size": 4251661,
-   "minOSVersion": "16.0",
-   "versions": [
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store 应用下载与安装工具",
+      "localizedDescription": "在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App，支持历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。标准版带实时活动与小组件，签名需占 2 个 App ID。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+      "tintColor": "#111111",
+      "category": "utilities",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T23:22:43+08:00",
+      "versionDescription": "稳定性修复与体验升级：修复 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 历史版本加载闪退与 iPadOS 导航栏异常等问题。",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23T23:22:43+08:00",
+          "localizedDescription": "稳定性修复与体验升级：修复 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 历史版本加载闪退与 iPadOS 导航栏异常等问题。",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
-     "date": "2026-12-31T16:22:32+08:00",
-     "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
-     "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。0.4.12 修复部分字体时间冒号与数字重叠、英文/数字/标点/日文假名位置偏移，修复字面大小和行距调整对英文、数字和日文不生效的问题，并新增中文标点间距调整；包含 0.4.9 的字符重叠与方框修复。",
-     "minOSVersion": "16.0",
-     "size": 4251661,
-     "version": "0.4.12"
-    }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  },
-  {
-   "name": "TryBox",
-   "bundleIdentifier": "app.tv.trybox.ios",
-   "developerName": "TryBox",
-   "subtitle": "电影电视剧播放（邀请制 Beta）",
-   "localizedDescription": "在 iPhone 和 iPad 上看电影和电视剧，4K 播放、无广告、片库大、字幕来源多。目前为邀请制 Beta，注册需邀请码。",
-   "iconURL": "https://trybox.app/__l5e/assets-v1/fa96f25f-e648-498f-b4f6-cf44857e2518/trybox-logo.png",
-   "category": "entertainment",
-   "version": "1.1.21",
-   "versionDate": "2026-12-28T18:18:04+08:00",
-   "versionDescription": "Beta 版更新至 1.1.21。",
-   "downloadURL": "https://assets.trybox.app/releases/trybox-ios-1.1.21.ipa",
-   "size": 65868275,
-   "minOSVersion": "17.0",
-   "versions": [
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS 系统美化与自定义工具",
+      "localizedDescription": "iOS 系统美化工具：Wallet 卡面、自定义应用图标、角标、状态栏、相机开关、系统微调等。支持 iOS 26.0–27.4 beta 与 TrollStore 设备。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T16:22:32+08:00",
+      "versionDescription": "支持 iOS/iPadOS 27.0–27.2.1。0.4.12 修复部分字体时间冒号与数字重叠、英文/数字/标点/日文假名位置偏移，修复字面大小和行距调整对英文、数字和日文不生效的问题，并新增中文标点间距调整；包含 0.4.9 的字符重叠与方框修复。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "date": "2026-12-31T16:22:32+08:00",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "localizedDescription": "支持 iOS/iPadOS 27.0–27.2.1。0.4.12 修复部分字体时间冒号与数字重叠、英文/数字/标点/日文假名位置偏移，修复字面大小和行距调整对英文、数字和日文不生效的问题，并新增中文标点间距调整；包含 0.4.9 的字符重叠与方框修复。",
+          "minOSVersion": "16.0",
+          "size": 4251661,
+          "version": "0.4.12"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
-     "version": "1.1.21",
-     "date": "2026-12-28T18:18:04+08:00",
-     "localizedDescription": "Beta 版更新至 1.1.21。",
-     "downloadURL": "https://assets.trybox.app/releases/trybox-ios-1.1.21.ipa",
-     "size": 65868275,
-     "minOSVersion": "17.0"
+      "name": "TryBox",
+      "bundleIdentifier": "app.tv.trybox.ios",
+      "developerName": "TryBox",
+      "subtitle": "电影电视剧播放（邀请制 Beta）",
+      "localizedDescription": "在 iPhone 和 iPad 上看电影和电视剧，4K 播放、无广告、片库大、字幕来源多。目前为邀请制 Beta，注册需邀请码。",
+      "iconURL": "https://trybox.app/__l5e/assets-v1/fa96f25f-e648-498f-b4f6-cf44857e2518/trybox-logo.png",
+      "category": "entertainment",
+      "version": "1.1.21",
+      "versionDate": "2026-12-28T18:18:04+08:00",
+      "versionDescription": "Beta 版更新至 1.1.21。",
+      "downloadURL": "https://assets.trybox.app/releases/trybox-ios-1.1.21.ipa",
+      "size": 65868275,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.1.21",
+          "date": "2026-12-28T18:18:04+08:00",
+          "localizedDescription": "Beta 版更新至 1.1.21。",
+          "downloadURL": "https://assets.trybox.app/releases/trybox-ios-1.1.21.ipa",
+          "size": 65868275,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "玻璃大王 (GlassKing)",
+      "bundleIdentifier": "com.talltze.glassking",
+      "developerName": "talltze",
+      "subtitle": "液态玻璃开源合集",
+      "localizedDescription": "为 17 款应用与系统解锁原生液态玻璃体验，纯本地配置、不注入不越狱。支持 iOS/iPadOS 26.0 及以上。",
+      "iconURL": "https://raw.githubusercontent.com/talltze/GlassKing/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "version": "1.2.2",
+      "versionDate": "2026-12-28T22:35:06+08:00",
+      "versionDescription": "v1.2.2：系统页 SpringBoard 写权限真实探测与透明反馈，沙盒只读时清晰标注需无沙盒的选项；底层写入与缓存同步加固。",
+      "downloadURL": "https://github.com/talltze/GlassKing/releases/download/v1.2.2/GlassKing.ipa",
+      "size": 7022192,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "date": "2026-12-28T22:35:06+08:00",
+          "downloadURL": "https://github.com/talltze/GlassKing/releases/download/v1.2.2/GlassKing.ipa",
+          "localizedDescription": "v1.2.2：系统页 SpringBoard 写权限真实探测与透明反馈，沙盒只读时清晰标注需无沙盒的选项；底层写入与缓存同步加固。",
+          "minOSVersion": "26.0",
+          "size": 7022192,
+          "version": "1.2.2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
-   ],
-   "appPermissions": {
-    "entitlements": [],
-    "privacy": {}
-   }
-  }
- ],
- "news": []
+  ],
+  "news": []
 }
