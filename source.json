@@ -44,19 +44,19 @@
       "localizedDescription": "集找番、追番、看番于一体的弹幕追番平台，支持 Bangumi 云同步、离线缓存与 BitTorrent 数据源。",
       "iconURL": "https://avatars.githubusercontent.com/u/166622089",
       "category": "entertainment",
-      "version": "6.5.1",
-      "versionDate": "2026-12-30T08:22:07+08:00",
-      "versionDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+      "version": "6.5.2",
+      "versionDate": "2027-01-02T09:19:00+08:00",
+      "versionDescription": "修复宽屏下从搜索结果打开番剧可能闪退；修复后台查询数据源失败可能闪退、动漫花园搜到末页后继续请求下一页；修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置等弹窗可能闪退；修复播放页后台刷新后重新加载视频、暂停的视频自行开始播放。",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
       "minOSVersion": "16.0",
       "versions": [
         {
-          "version": "6.5.1",
-          "date": "2026-12-30T08:22:07+08:00",
-          "localizedDescription": "6.5.1 修复 macOS 13.3–15.3 无法播放视频；6.5.0 新增 DLNA 投屏、搜索支持关键词/番剧编号/链接、Jellyfin 串流与转码、评论详情与回复通知、弹幕质量筛选，修复 iOS 视频增强菜单崩溃等问题。",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "version": "6.5.2",
+          "date": "2027-01-02T09:19:00+08:00",
+          "localizedDescription": "修复宽屏下从搜索结果打开番剧可能闪退；修复后台查询数据源失败可能闪退、动漫花园搜到末页后继续请求下一页；修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置等弹窗可能闪退；修复播放页后台刷新后重新加载视频、暂停的视频自行开始播放。",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
           "minOSVersion": "16.0",
-          "size": 49913460
+          "size": 49912613
         }
       ],
       "appPermissions": {
@@ -64,7 +64,7 @@
         "privacy": {}
       },
       "tintColor": "6c9cc4",
-      "size": 49913460
+      "size": 49912613
     },
     {
       "name": "EhPanda",
@@ -125,21 +125,21 @@
       "name": "Reddit (MoesReddit)",
       "bundleIdentifier": "com.reddit.Reddit",
       "developerName": "Moe",
-      "subtitle": "MoesReddit 4.9.5",
-      "localizedDescription": "注入 MoesReddit 4.9.5 的 Reddit 2026.50.0，三指长按打开 moemod 菜单。",
+      "subtitle": "MoesReddit 4.10.28",
+      "localizedDescription": "注入 MoesReddit 4.10.28 稳定版的 Reddit 2026.50.0，三指长按打开 moemod 菜单。",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "category": "social",
       "version": "2026.50.0",
-      "versionDate": "2026-12-18T00:00:00+08:00",
-      "versionDescription": "Reddit 更新至 2026.50.0，MoesReddit 4.9.5。",
-      "downloadURL": "https://drive.google.com/uc?id=1kO2egaWSngN7lhXMtuuWNk0q9-ftm_6S&export=download",
+      "versionDate": "2027-01-01T00:00:00+08:00",
+      "versionDescription": "Reddit 维持 2026.50.0，MoesReddit 稳定版更新至 4.10.28。",
+      "downloadURL": "https://drive.google.com/uc?id=1_iCVJrN9rDXbDAg7GGbmPnl1nOthh-wv&export=download",
       "minOSVersion": "16.0",
       "versions": [
         {
           "version": "2026.50.0",
-          "date": "2026-12-18T00:00:00+08:00",
-          "localizedDescription": "Reddit 更新至 2026.50.0，MoesReddit 4.9.5。",
-          "downloadURL": "https://drive.google.com/uc?id=1kO2egaWSngN7lhXMtuuWNk0q9-ftm_6S&export=download",
+          "date": "2027-01-01T00:00:00+08:00",
+          "localizedDescription": "Reddit 维持 2026.50.0，MoesReddit 稳定版更新至 4.10.28。",
+          "downloadURL": "https://drive.google.com/uc?id=1_iCVJrN9rDXbDAg7GGbmPnl1nOthh-wv&export=download",
           "minOSVersion": "16.0"
         }
       ],
@@ -182,24 +182,24 @@
       "name": "Instagram (RyukGram)",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "faroukbmiled",
-      "subtitle": "RyukGram 2.2.0 · plugins 版",
-      "localizedDescription": "注入 RyukGram 2.2.0 的 Instagram，带隐私、下载与界面增强功能，plugins 版。",
+      "subtitle": "RyukGram 2.3.0 · plugins 版",
+      "localizedDescription": "注入 RyukGram 2.3.0 的 Instagram，带隐私、下载与界面增强功能，plugins 版。",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
       "category": "social",
       "version": "460.0.0",
-      "versionDate": "2026-12-24T00:00:00Z",
-      "versionDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
-      "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
+      "versionDate": "2027-01-01T00:00:00Z",
+      "versionDescription": "RyukGram 更新至 2.3.0（Instagram 460.0.0 基底）：新增罗马尼亚文/捷克文翻译、网格信息流、探索视频停留封面、语音消息后台播放、上传音频与音效、私人昵称、逐账号通知设置、群聊提及按钮、Reels 全屏与新展开播放器、私人笔记与幽灵粉丝等；修复聊天筛选、长聊天导出、阅后即焚保存、限动与 Reels 界面、侧载登录闪退等多项问题。",
+      "downloadURL": "https://source.ryuksign.com/ipas/b38c1b81c72d9506930b.ipa",
       "minOSVersion": "16.3",
-      "size": 417310576,
+      "size": 396477226,
       "versions": [
         {
           "version": "460.0.0",
-          "date": "2026-12-24T00:00:00Z",
-          "localizedDescription": "RyukGram 更新至 2.2.0，适配 Instagram 460，修复原生标签栏与通知预览等问题。",
-          "downloadURL": "https://source.ryuksign.com/ipas/13fa3011757ddaced8d6.ipa",
+          "date": "2027-01-01T00:00:00Z",
+          "localizedDescription": "RyukGram 更新至 2.3.0（Instagram 460.0.0 基底）：新增罗马尼亚文/捷克文翻译、网格信息流、探索视频停留封面、语音消息后台播放、上传音频与音效、私人昵称、逐账号通知设置、群聊提及按钮、Reels 全屏与新展开播放器、私人笔记与幽灵粉丝等；修复聊天筛选、长聊天导出、阅后即焚保存、限动与 Reels 界面、侧载登录闪退等多项问题。",
+          "downloadURL": "https://source.ryuksign.com/ipas/b38c1b81c72d9506930b.ipa",
           "minOSVersion": "16.3",
-          "size": 417310576
+          "size": 396477226
         }
       ],
       "appPermissions": {
@@ -211,24 +211,24 @@
       "name": "TikTok (nxTikTok)",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "@ipavault",
-      "subtitle": "nxTikTok 1.5.5 · No Plugins",
-      "localizedDescription": "注入 nxTikTok 1.5.5 的 TikTok，去广告、无水印下载、OLED 深色主题与区域解锁，No Plugins 版。",
+      "subtitle": "nxTikTok 1.6",
+      "localizedDescription": "注入 nxTikTok 1.6 的 TikTok，带下载、地区与信息流控制等全能增强功能。",
       "iconURL": "https://fastsign.dev/tg-icon/ipavault/2144.png",
       "category": "entertainment",
       "version": "48.3.0",
-      "versionDate": "2026-12-25T00:00:00+08:00",
-      "versionDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-      "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+      "versionDate": "2026-12-31T00:00:00+08:00",
+      "versionDescription": "TikTok 维持 48.3.0，nxTikTok 更新至 1.6：下载、地区与信息流控制等全能增强。",
+      "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2261-TikTok%2048.3.0%20%28NXTikTok%201.6%29%20%5B@ipavault%5D.ipa",
       "minOSVersion": "15.0",
-      "size": 604360622,
+      "size": 577743444,
       "versions": [
         {
           "version": "48.3.0",
-          "date": "2026-12-25T00:00:00+08:00",
-          "localizedDescription": "TikTok 更新至 48.3.0，nxTikTok 1.5.5。",
-          "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2144-TikTok%2048.3.0%20%28NXTikTok%201.5.5%29%20%5B@ipavault%5D.ipa",
+          "date": "2026-12-31T00:00:00+08:00",
+          "localizedDescription": "TikTok 维持 48.3.0，nxTikTok 更新至 1.6：下载、地区与信息流控制等全能增强。",
+          "downloadURL": "https://fastsign.dev/d/conl810q/ipavault/2261-TikTok%2048.3.0%20%28NXTikTok%201.6%29%20%5B@ipavault%5D.ipa",
           "minOSVersion": "15.0",
-          "size": 604360622
+          "size": 577743444
         }
       ],
       "appPermissions": {
