@@ -132,14 +132,14 @@
       "version": "2026.50.0",
       "versionDate": "2027-01-01T00:00:00+08:00",
       "versionDescription": "Reddit 维持 2026.50.0，MoesReddit 稳定版更新至 4.10.28。",
-      "downloadURL": "https://drive.google.com/uc?id=1_iCVJrN9rDXbDAg7GGbmPnl1nOthh-wv&export=download",
+      "downloadURL": "https://drive.usercontent.google.com/download?id=1_iCVJrN9rDXbDAg7GGbmPnl1nOthh-wv&export=download&confirm=t",
       "minOSVersion": "16.0",
       "versions": [
         {
           "version": "2026.50.0",
           "date": "2027-01-01T00:00:00+08:00",
           "localizedDescription": "Reddit 维持 2026.50.0，MoesReddit 稳定版更新至 4.10.28。",
-          "downloadURL": "https://drive.google.com/uc?id=1_iCVJrN9rDXbDAg7GGbmPnl1nOthh-wv&export=download",
+          "downloadURL": "https://drive.usercontent.google.com/download?id=1_iCVJrN9rDXbDAg7GGbmPnl1nOthh-wv&export=download&confirm=t",
           "minOSVersion": "16.0"
         }
       ],
